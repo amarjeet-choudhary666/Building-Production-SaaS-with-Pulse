@@ -4,9 +4,7 @@
 
 Pulse is a real-world SaaS backend and uptime-monitoring platform. It combines Go microservices, PostgreSQL, NATS, Redis, Temporal, ClickHouse, and Kubernetes into a 34-episode learning project.
 
-[![Go](https://img.shields.io/badge/Go-1.27+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
 [![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
-[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 ## What you will build
 
@@ -142,6 +140,3 @@ proto/      Protocol Buffer definitions
 sql/        SQL queries and migrations
 ```
 
-## License
-
-Licensed under the [MIT License](LICENSE).
