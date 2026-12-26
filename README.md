@@ -1,80 +1,147 @@
-# Pulse: Building Production SaaS with Go
+# Pulse
 
-Pulse is a production-style SaaS backend and uptime-monitoring platform written in Go. This repository contains a complete microservices implementation built through a 34-part course:
+**Production SaaS infrastructure, built step by step in Go**
+
+Pulse is a real-world SaaS backend and uptime-monitoring platform. It combines Go microservices, PostgreSQL, NATS, Redis, Temporal, ClickHouse, and Kubernetes into a 34-episode learning project.
+
+[![Go](https://img.shields.io/badge/Go-1.27+-00ADD8?logo=go&logoColor=white)](https://go.dev/)
+[![Docker](https://img.shields.io/badge/Docker-Compose-2496ED?logo=docker&logoColor=white)](https://docs.docker.com/compose/)
+[![License](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
+## What you will build
+
+- Multi-tenant identity, sessions, SSO, teams, roles, and permissions
+- Scheduled HTTP monitors with reliable scheduling and workers
+- Plans, subscriptions, invoices, failed-payment handling, and Stripe integration
+- Usage metering, quotas, entitlements, and feature flags
+- Notifications, outbound webhooks, public APIs, and API keys
+- Tamper-evident audit logs, encryption, data export, and retention
+- Analytics, SaaS metrics, observability, load testing, and Kubernetes deployment
+
+## Technology stack
+
+| Area | Technologies |
+|---|---|
+| Services | Go, ConnectRPC, Protocol Buffers |
+| Data | PostgreSQL, Redis, ClickHouse |
+| Messaging | NATS JetStream |
+| Workflows | Temporal |
+| Payments | Stripe API, signed webhooks |
+| Observability | OpenTelemetry, Grafana, Tempo, Loki, Prometheus |
+| Deployment | Docker Compose, Kubernetes, Helm, k6 |
+
+## Course
 
 **Go Microservices: Build a Real SaaS Backend**
 
-It covers the backend systems needed to operate a real SaaS product, including identity and authorization, tenant isolation, subscriptions and billing, usage metering, scheduled monitoring, notifications, public APIs, observability, and Kubernetes deployment.
-
-- ▶ **The course on YouTube**: _link coming soon_
-- ▶ **In chapters, with your progress saved**: _link coming soon_
-
-## Follow Along: One Branch per Episode
-
-Each episode ends with a commit, and each episode has its own branch holding the code **as it is at the end of that
-episode**. To start an episode where the video starts, check out the previous episode's branch:
+Each episode ends in a commit and has its own branch. The `main` branch contains the complete project.
 
 ```bash
 git clone https://github.com/amarjeet-choudhary666/Building-Production-SaaS-with-Pulse.git
 cd Building-Production-SaaS-with-Pulse
-git checkout ep01   # the code at the end of episode 1, where episode 2 begins
+git checkout ep01
 ```
 
-`main` holds the latest episode plus this README.
+### Episode overview
 
-| Branch | Episode | What we build |
-|---|---|---|
-| [`ep01`](https://github.com/amarjeet-666/pulse/tree/ep01) | 1. What a Real SaaS Backend Is | The service kit, Postgres, and identity with health checks |
-| [`ep02`](https://github.com/amarjeet-666/pulse/tree/ep02) | 2. Services That Talk | Protobuf contracts, ConnectRPC, and the gateway in front of identity |
-| [`ep03`](https://github.com/amarjeet-666/pulse/tree/ep03) | 3. Tenants That Never Leak | Postgres with Row-Level Security, and a role per service |
-| [`ep04`](https://github.com/amarjeet-666/pulse/tree/ep04) | 4. Tenant Context Everywhere | Signed internal tokens from the gateway, verified by every service |
-| [`ep05`](https://github.com/amarjeet-666/pulse/tree/ep05) | 5. Sign-up and Sessions | Sign-up, argon2id passwords, sessions in a cookie, and login throttling |
-| [`ep06`](https://github.com/amarjeet-666/pulse/tree/ep06) | 6. Teams, Roles and Permissions | Permissions declared per RPC, invitations, custom roles, and the last owner |
-| [`ep07`](https://github.com/amarjeet-666/pulse/tree/ep07) | 7. Two-Factor and Single Sign-On | Two-factor login, and single sign-on per organization |
-| [`ep08`](https://github.com/amarjeet-666/pulse/tree/ep08) | 8. Events You Can Trust | JetStream, a transactional outbox, and consumers that handle an event once |
-| [`ep09`](https://github.com/amarjeet-666/pulse/tree/ep09) | 9. The Product: Monitors and Checks | Monitors and checks per tenant, an HTTP probe with timings, and an egress guard |
-| [`ep10`](https://github.com/amarjeet-666/pulse/tree/ep10) | 10. Scheduling Checks at Scale | Checks on a schedule, a JetStream work queue, prober workers, and dead letters |
-| [`ep11`](https://github.com/amarjeet-666/pulse/tree/ep11) | 11. Noisy Neighbours | Fair claiming per tenant, backpressure, a cap on turns in flight, and an outbox sweep |
-| [`ep12`](https://github.com/amarjeet-666/pulse/tree/ep12) | 12. Plans and Subscriptions | Money as whole cents, a catalog, subscription states, trials, and proration |
-| [`ep13`](https://github.com/amarjeet-666/pulse/tree/ep13) | 13. Durable Workflows with Temporal | Durable subscription workflows with Temporal: trials, renewals, signals and a versioned reminder |
-| [`ep14`](https://github.com/amarjeet-666/pulse/tree/ep14) | 14. Invoices and Getting Paid | Invoices with gapless numbers, a payment provider interface, payfake, signed webhooks, and a Stripe adapter |
-| [`ep15`](https://github.com/amarjeet-666/pulse/tree/ep15) | 15. Failed Payments and Dunning | Dunning with retries, emails, suspension at the gateway, and recovery |
-| [`ep16`](https://github.com/amarjeet-666/pulse/tree/ep16) | 16. Entitlements | Plans as limits and features, a cached client, limits in monitor, an SSO gate and overrides |
-| [`ep17`](https://github.com/amarjeet-666/pulse/tree/ep17) | 17. Feature Flags | Flags in every service, stable rollouts, a kill switch, and HEAD checks behind one |
-| [`ep18`](https://github.com/amarjeet-666/pulse/tree/ep18) | 18. Usage Metering | Usage events counted once in ClickHouse, in batches, with hourly rollups and a usage API |
-| [`ep19`](https://github.com/amarjeet-666/pulse/tree/ep19) | 19. Quotas and Overage | Quotas in Redis with hard and soft limits, alerts, reconciliation, and overage on the next invoice |
-| [`ep20`](https://github.com/amarjeet-666/pulse/tree/ep20) | 20. Notifications | Deliveries with retries, templates, preferences, a live inbox, alerts that don't flap, and identity's emails |
-| [`ep21`](https://github.com/amarjeet-666/pulse/tree/ep21) | 21. Outbound Webhooks | Outbound webhooks, signed the Standard Webhooks way, with retries, a delivery log, replay, automatic disabling and secret rotation |
-| [`ep22`](https://github.com/amarjeet-666/pulse/tree/ep22) | 22. A Public API and API Keys | A public API from an OpenAPI contract, with API keys, problem details, cursor pagination and deprecation headers |
-| [`ep23`](https://github.com/amarjeet-666/pulse/tree/ep23) | 23. Rate Limits and Idempotency | Token-bucket rate limits in Redis, idempotency keys, a generated client and an API reference page |
-| [`ep24`](https://github.com/amarjeet-666/pulse/tree/ep24) | 24. Onboarding and Offboarding a Tenant | Tenant states, onboarding and offboarding as Temporal workflows with compensation, and one person in several organizations |
-| [`ep25`](https://github.com/amarjeet-666/pulse/tree/ep25) | 25. The Audit Trail | A tamper-evident audit trail per tenant, recorded through every service's outbox, with signed checkpoints, an API, and an export the CLI verifies offline |
-| [`ep26`](https://github.com/amarjeet-666/pulse/tree/ep26) | 26. Encryption and Data Rights | Envelope encryption with a key per tenant, secrets sealed and moved over live, key rotation, and erasure as a workflow across every service |
-| [`ep27`](https://github.com/amarjeet-666/pulse/tree/ep27) | 27. Data Export and Retention | A customer's full copy as a workflow across every service, with a signed link that expires, and retention: one policy per service and a job that prunes in batches |
-| [`ep28`](https://github.com/amarjeet-666/pulse/tree/ep28) | 28. Analytics and Reporting | Check results in ClickHouse, shipped in batches and stored once, with rollups, a report API, a backfill, and a week of checks in Postgres, partitioned by day |
-| [`ep29`](https://github.com/amarjeet-666/pulse/tree/ep29) | 29. SaaS Metrics | Pulse's own numbers from every subscription change, kept for good from an opening balance: MRR and its movements, churn, trial conversion, a staff-only metrics API and CLI, a Grafana dashboard, and weekly reports on Temporal schedules |
-| [`ep30`](https://github.com/amarjeet-666/pulse/tree/ep30) | 30. Platform Administration | A staff-only admin service, a second token issuer, holds, audited access to a customer's account, and credits |
-| [`ep31`](https://github.com/amarjeet-666/pulse/tree/ep31) | 31. Observability | Traces, logs and metrics through OpenTelemetry, set up once in the kit: one trace across Connect, the database, the outbox, NATS and Temporal; logs that carry it; lag gauges; and an objective with a burn-rate alert |
-| [`ep32`](https://github.com/amarjeet-666/pulse/tree/ep32) | 32. Under Load | A k6 load test of our customers; profiles on a private port; a pool size per service; key lookups the gateway remembers; one deadline per request; retries with a budget; and an in-flight limit |
-| [`ep33`](https://github.com/amarjeet-666/pulse/tree/ep33) | 33. Shipping to Kubernetes | One image for every service; a kind cluster and a Helm chart; migrations as a Job; probes; calls spread over every copy; a connection budget; a stop that drains first; and an autoscaler |
-| [`ep34`](https://github.com/amarjeet-666/pulse/tree/ep34) | 34. Ready for Production | Services prove who they are, and calls name their callers; a NATS user per service; goose's table and the SSO issuer closed; backups, a restore and a weekly drill; make ci and a workflow; sqlc regenerated; the head-checks flag removed |
+<details>
+<summary><strong>Episodes 01-10: Foundation and monitoring</strong></summary>
 
-## Run it
+| Episode | Topic |
+|---:|---|
+| 01 | Real SaaS backend foundations, Postgres, identity, and health checks |
+| 02 | Protobuf contracts, ConnectRPC, and the API gateway |
+| 03 | Tenant isolation with PostgreSQL Row-Level Security |
+| 04 | Signed internal tenant context |
+| 05 | Sign-up, Argon2id passwords, sessions, and login throttling |
+| 06 | Teams, invitations, roles, permissions, and last-owner protection |
+| 07 | Two-factor authentication and organization SSO |
+| 08 | Transactional outbox and reliable JetStream events |
+| 09 | Monitors, HTTP probes, timings, and egress protection |
+| 10 | Scheduled checks, workers, queues, and dead letters |
 
-You need Go 1.27 or newer, Docker, and `make`.
+</details>
+
+<details>
+<summary><strong>Episodes 11-20: Scale and billing</strong></summary>
+
+| Episode | Topic |
+|---:|---|
+| 11 | Fair tenant scheduling, backpressure, and outbox sweeps |
+| 12 | Plans, subscriptions, trials, proration, and whole-cent money |
+| 13 | Durable subscription workflows with Temporal |
+| 14 | Gapless invoices, payment providers, and Stripe |
+| 15 | Failed-payment dunning and account recovery |
+| 16 | Entitlements, plan limits, and feature overrides |
+| 17 | Feature flags and stable rollouts |
+| 18 | Usage metering and ClickHouse rollups |
+| 19 | Redis quotas, alerts, reconciliation, and overage |
+| 20 | Notifications, templates, preferences, and live inboxes |
+
+</details>
+
+<details>
+<summary><strong>Episodes 21-34: APIs, security, and production</strong></summary>
+
+| Episode | Topic |
+|---:|---|
+| 21 | Signed outbound webhooks and delivery retries |
+| 22 | Public API, API keys, pagination, and API documentation |
+| 23 | Rate limiting and idempotency |
+| 24 | Tenant onboarding and offboarding workflows |
+| 25 | Tamper-evident tenant audit trails |
+| 26 | Envelope encryption and data erasure |
+| 27 | Customer data exports and retention policies |
+| 28 | Analytics reporting and PostgreSQL partitioning |
+| 29 | MRR, churn, trial conversion, and SaaS metrics |
+| 30 | Staff administration, account holds, and credits |
+| 31 | End-to-end traces, logs, metrics, and alerts |
+| 32 | Load testing, connection pools, deadlines, and backpressure |
+| 33 | Kubernetes deployment with Helm and autoscaling |
+| 34 | Production hardening, backups, restore drills, and CI |
+
+</details>
+
+## Run locally
+
+Requirements:
+
+- Go 1.27+
+- Docker
+- `make`
 
 ```bash
-make up        # Postgres, NATS, Redis, Temporal, ClickHouse and the rest, in Docker Compose
-make migrate   # every service's database migrations
-make run-gateway   # then, each in its own terminal: make run-identity, make run-monitor, …
-make test      # unit tests, and integration tests when the Compose stack is running
+make up
+make migrate
+make run-gateway
 ```
 
-The gateway listens on `http://localhost:8080`. Requests to try are in `api/*.http` (the VS Code REST Client
-extension runs them). Earlier branches have fewer services: the Makefile of the branch you're on shows what it runs.
+The gateway listens at `http://localhost:8080`. Open the `.http` files in [api/](api/) with a compatible REST client.
+
+Run each additional service in a separate terminal:
+
+```bash
+make run-identity
+make run-monitor
+```
+
+To run tests:
+
+```bash
+make test
+```
+
+## Project structure
+
+```text
+api/        HTTP and RPC examples
+cmd/        Service entry points
+deploy/     Docker Compose, Kubernetes, and observability configuration
+internal/   Domain services and shared infrastructure
+proto/      Protocol Buffer definitions
+sql/        SQL queries and migrations
+```
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
-#   B u i l d i n g - P r o d u c t i o n - S a a S - w i t h - P u l s e  
- 
+Licensed under the [MIT License](LICENSE).
