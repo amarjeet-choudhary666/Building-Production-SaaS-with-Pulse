@@ -12,7 +12,7 @@ import (
 	"connectrpc.com/otelconnect"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/dev-marker/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
 )
 
 // HandlerOptions is what every Pulse handler is built with: a request ID, a checked token,

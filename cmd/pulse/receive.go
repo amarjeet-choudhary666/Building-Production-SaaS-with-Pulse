@@ -11,7 +11,7 @@ import (
 	"sync"
 	"time"
 
-	"github.com/dev-marker/pulse/internal/platform/webhook"
+	"github.com/amarjeet-666/pulse/internal/platform/webhook"
 )
 
 // receive is a webhook receiver of our own, the kind a customer runs to hear

@@ -3,7 +3,7 @@ package identity
 import (
 	"context"
 
-	notifyv1 "github.com/dev-marker/pulse/gen/pulse/notify/v1"
+	notifyv1 "github.com/amarjeet-666/pulse/gen/pulse/notify/v1"
 )
 
 // A Mailer sends the emails that carry a secret link: a verification, a reset,

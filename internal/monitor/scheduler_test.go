@@ -11,8 +11,8 @@ import (
 	"github.com/jackc/pgx/v5"
 	"google.golang.org/protobuf/proto"
 
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // placeOf returns a monitor's row on the schedule, and false when it has none.

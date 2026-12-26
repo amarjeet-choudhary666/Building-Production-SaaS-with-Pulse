@@ -6,7 +6,7 @@ import (
 
 	"connectrpc.com/connect"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
 )
 
 // amount is money in the public JSON: a whole number of cents, and the currency.

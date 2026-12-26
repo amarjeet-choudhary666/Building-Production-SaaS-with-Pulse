@@ -8,8 +8,8 @@ import (
 
 	"google.golang.org/protobuf/proto"
 
-	auditv1 "github.com/dev-marker/pulse/gen/pulse/audit/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
+	auditv1 "github.com/amarjeet-666/pulse/gen/pulse/audit/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
 )
 
 // Who did it comes from the context, by itself: a person's token, a key's,

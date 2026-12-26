@@ -9,8 +9,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Handle is the handler for the events customers can hear about. It writes

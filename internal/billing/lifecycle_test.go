@@ -9,8 +9,8 @@ import (
 	"go.temporal.io/sdk/testsuite"
 	"go.temporal.io/sdk/workflow"
 
-	"github.com/dev-marker/pulse/internal/billing/pay"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/billing/pay"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 const days = 24 * time.Hour

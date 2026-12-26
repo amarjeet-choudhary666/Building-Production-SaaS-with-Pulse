@@ -8,7 +8,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/api"
+	"github.com/amarjeet-666/pulse/api"
 )
 
 // report prints what the organization's checks add up to, over the last

@@ -10,11 +10,11 @@ import (
 	"connectrpc.com/connect"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	"github.com/dev-marker/pulse/internal/platform/audit"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/money"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/audit"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/money"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // StaffHandler serves billing's StaffService: an organization's account as

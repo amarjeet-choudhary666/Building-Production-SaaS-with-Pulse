@@ -8,8 +8,8 @@ import (
 
 	"github.com/ClickHouse/clickhouse-go/v2/lib/driver"
 
-	"github.com/dev-marker/pulse/internal/platform/clickhouse"
-	"github.com/dev-marker/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/clickhouse"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
 )
 
 // Open returns a connection logged in as the service's own user, after

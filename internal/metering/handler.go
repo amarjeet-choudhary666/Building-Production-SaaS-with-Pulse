@@ -8,11 +8,11 @@ import (
 	"connectrpc.com/connect"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
-	"github.com/dev-marker/pulse/gen/pulse/metering/v1/meteringv1connect"
-	"github.com/dev-marker/pulse/internal/platform/server"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
-	"github.com/dev-marker/pulse/internal/platform/usage"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/metering/v1/meteringv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/usage"
 )
 
 // The longest range one call may ask for.

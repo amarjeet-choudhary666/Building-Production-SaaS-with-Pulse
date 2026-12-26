@@ -10,8 +10,8 @@ import (
 	"connectrpc.com/connect"
 	"github.com/jackc/pgx/v5"
 
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // release is the request a deploy script sends, with the key it sends it with.

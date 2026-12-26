@@ -19,11 +19,11 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/internal/notify"
-	"github.com/dev-marker/pulse/internal/platform/crypt"
-	"github.com/dev-marker/pulse/internal/platform/egress"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
-	"github.com/dev-marker/pulse/internal/platform/webhook"
+	"github.com/amarjeet-666/pulse/internal/notify"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt"
+	"github.com/amarjeet-666/pulse/internal/platform/egress"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/webhook"
 )
 
 const (

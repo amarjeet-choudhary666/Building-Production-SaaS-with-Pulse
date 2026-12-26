@@ -4,9 +4,9 @@ import (
 	"testing"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/monitor/migrations"
-	"github.com/dev-marker/pulse/internal/platform/erasure/erasuretest"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/monitor/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure/erasuretest"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
 )
 
 // What an organization leaves in monitor: a monitor on the schedule, a

@@ -9,8 +9,8 @@ import (
 	"github.com/jackc/pgx/v5/pgconn"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/internal/identity/db"
-	"github.com/dev-marker/pulse/internal/platform/crypt"
+	"github.com/amarjeet-666/pulse/internal/identity/db"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt"
 )
 
 // PostgresStore keeps organizations and their members in identity's own database.

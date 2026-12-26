@@ -13,7 +13,7 @@ import (
 	"google.golang.org/protobuf/types/known/structpb"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	webhooksv1 "github.com/dev-marker/pulse/gen/pulse/webhooks/v1"
+	webhooksv1 "github.com/amarjeet-666/pulse/gen/pulse/webhooks/v1"
 )
 
 // SendTest sends one endpoint a webhook.test message, whatever types it

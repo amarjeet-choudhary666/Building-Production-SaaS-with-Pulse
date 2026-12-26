@@ -6,8 +6,8 @@ import (
 
 	"google.golang.org/protobuf/types/known/durationpb"
 
-	"github.com/dev-marker/pulse/api"
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/api"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
 )
 
 // publicCheck is a check the way the contract says it. Its durations are in

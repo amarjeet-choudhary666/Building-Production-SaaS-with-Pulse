@@ -10,8 +10,8 @@ import (
 
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	"github.com/dev-marker/pulse/api"
-	auditv1 "github.com/dev-marker/pulse/gen/pulse/audit/v1"
+	"github.com/amarjeet-666/pulse/api"
+	auditv1 "github.com/amarjeet-666/pulse/gen/pulse/audit/v1"
 )
 
 // The audit trail: two operations in the contract, for people and for keys

@@ -7,7 +7,7 @@ import (
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
 )
 
 // organization says where the caller's organization is in its life. A new

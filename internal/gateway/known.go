@@ -7,8 +7,8 @@ import (
 	"time"
 	"uuid"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // known remembers what identity said about the keys we've seen lately, so a

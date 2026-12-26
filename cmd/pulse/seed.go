@@ -14,11 +14,11 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	"github.com/dev-marker/pulse/internal/analytics"
-	"github.com/dev-marker/pulse/internal/platform/clickhouse"
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	"github.com/amarjeet-666/pulse/internal/analytics"
+	"github.com/amarjeet-666/pulse/internal/platform/clickhouse"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // seed plays a year of a few hundred customers: sign-ups and trials,

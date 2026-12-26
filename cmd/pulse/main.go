@@ -17,8 +17,8 @@ import (
 
 	"github.com/pquerna/otp/totp"
 
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/authz"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
 )
 
 func main() {

@@ -10,10 +10,10 @@ import (
 	"testing"
 	"uuid"
 
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	"github.com/dev-marker/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/ratelimit"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/ratelimit"
 )
 
 // fakePlans stands in for the entitlements service: every organization is on

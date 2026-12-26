@@ -7,7 +7,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/money"
+	"github.com/amarjeet-666/pulse/internal/platform/money"
 )
 
 // An Interval is how often a price is paid.

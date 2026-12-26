@@ -8,8 +8,8 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/postgres"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres"
 )
 
 // Open returns a pool that is logged in as the service's app role, after applying its

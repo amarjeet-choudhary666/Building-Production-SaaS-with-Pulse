@@ -11,10 +11,10 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/monitor"
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/postgres"
+	"github.com/amarjeet-666/pulse/internal/monitor"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 

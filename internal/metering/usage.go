@@ -10,8 +10,8 @@ import (
 	"github.com/ClickHouse/clickhouse-go/v2/lib/driver"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // query runs sql for the organization in ctx, and for nobody else. Our tables'

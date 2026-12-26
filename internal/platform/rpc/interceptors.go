@@ -14,8 +14,8 @@ import (
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // requestID makes sure a call a handler serves has an ID. It comes from the

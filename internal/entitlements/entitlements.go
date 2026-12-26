@@ -13,12 +13,12 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	"github.com/dev-marker/pulse/internal/entitlements/db"
-	"github.com/dev-marker/pulse/internal/platform/audit"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	"github.com/amarjeet-666/pulse/internal/entitlements/db"
+	"github.com/amarjeet-666/pulse/internal/platform/audit"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Entitlements is what one organization may do right now.

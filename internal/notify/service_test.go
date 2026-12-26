@@ -8,17 +8,17 @@ import (
 
 	"connectrpc.com/connect"
 
-	notifyv1 "github.com/dev-marker/pulse/gen/pulse/notify/v1"
-	"github.com/dev-marker/pulse/internal/notify/migrations"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/rpc"
-	"github.com/dev-marker/pulse/internal/platform/rpc/rpctest"
-	"github.com/dev-marker/pulse/internal/platform/server"
-	"github.com/dev-marker/pulse/internal/platform/tenant/tenanttest"
+	notifyv1 "github.com/amarjeet-666/pulse/gen/pulse/notify/v1"
+	"github.com/amarjeet-666/pulse/internal/notify/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc/rpctest"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant/tenanttest"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // Every call refuses a caller with no token, the stream too.

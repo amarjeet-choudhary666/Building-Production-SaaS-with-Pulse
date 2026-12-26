@@ -12,10 +12,10 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	auditv1 "github.com/dev-marker/pulse/gen/pulse/audit/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/rpc"
+	auditv1 "github.com/amarjeet-666/pulse/gen/pulse/audit/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
 )
 
 // The kinds of actor.

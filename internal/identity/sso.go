@@ -16,11 +16,11 @@ import (
 	"github.com/coreos/go-oidc/v3/oidc"
 	"golang.org/x/oauth2"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/egress"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/rpc"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/egress"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // ssoStateTTL is how long somebody has to log in at their provider.

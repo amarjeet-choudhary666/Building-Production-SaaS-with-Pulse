@@ -12,10 +12,10 @@ import (
 	"go.temporal.io/api/serviceerror"
 	"go.temporal.io/sdk/client"
 
-	"github.com/dev-marker/pulse/internal/identity/db"
-	"github.com/dev-marker/pulse/internal/platform/telemetry"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/identity/db"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // The workflows a row in workflow_starts can ask for.

@@ -13,8 +13,8 @@ import (
 
 	"connectrpc.com/connect"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/gen/pulse/identity/v1/identityv1connect"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/identity/v1/identityv1connect"
 )
 
 // stub is an OrganizationService whose GetOrganization does whatever the test says.

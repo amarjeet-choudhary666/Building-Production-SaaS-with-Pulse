@@ -7,7 +7,7 @@
 package meteringv1
 
 import (
-	_ "github.com/dev-marker/pulse/gen/pulse/authz/v1"
+	_ "github.com/amarjeet-666/pulse/gen/pulse/authz/v1"
 	protoreflect "google.golang.org/protobuf/reflect/protoreflect"
 	protoimpl "google.golang.org/protobuf/runtime/protoimpl"
 	timestamppb "google.golang.org/protobuf/types/known/timestamppb"

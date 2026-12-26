@@ -4,8 +4,8 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/dev-marker/pulse/api"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/api"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
 )
 
 // Past what the plan allows is a 402 that names the key, and says a bigger

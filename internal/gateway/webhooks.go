@@ -8,7 +8,7 @@ import (
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
 
-	webhooksv1 "github.com/dev-marker/pulse/gen/pulse/webhooks/v1"
+	webhooksv1 "github.com/amarjeet-666/pulse/gen/pulse/webhooks/v1"
 )
 
 // The routes of outbound webhooks: where an organization wants to be told,

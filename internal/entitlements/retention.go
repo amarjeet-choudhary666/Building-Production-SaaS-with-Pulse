@@ -1,7 +1,7 @@
 package entitlements
 
 import (
-	"github.com/dev-marker/pulse/internal/platform/retention"
+	"github.com/amarjeet-666/pulse/internal/platform/retention"
 )
 
 // Retention is how long entitlements keeps each kind of data, and why: the list a

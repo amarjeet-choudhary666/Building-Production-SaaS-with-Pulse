@@ -9,7 +9,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/internal/platform/telemetry"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry"
 )
 
 // Open connects a pool to the database at url, and checks that Postgres answers.

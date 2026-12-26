@@ -8,9 +8,9 @@ import (
 
 	"go.temporal.io/sdk/testsuite"
 
-	"github.com/dev-marker/pulse/internal/billing/pay"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/billing/pay"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // weeks is the schedule a product might pick: tries after three days, four

@@ -12,8 +12,8 @@ import (
 	"io"
 	"os"
 
-	"github.com/dev-marker/pulse/api"
-	"github.com/dev-marker/pulse/internal/audit/chain"
+	"github.com/amarjeet-666/pulse/api"
+	"github.com/amarjeet-666/pulse/internal/audit/chain"
 )
 
 // trail is what a customer's security team does with the trail: read it, a

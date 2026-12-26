@@ -10,13 +10,13 @@ import (
 	"github.com/jackc/pgx/v5"
 	"google.golang.org/protobuf/proto"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	"github.com/dev-marker/pulse/internal/entitlements/migrations"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
-	"github.com/dev-marker/pulse/internal/platform/tenant/tenanttest"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	"github.com/amarjeet-666/pulse/internal/entitlements/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant/tenanttest"
 )
 
 func newStore(t *testing.T) *Store {

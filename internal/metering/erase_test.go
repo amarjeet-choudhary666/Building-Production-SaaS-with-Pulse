@@ -6,11 +6,11 @@ import (
 	"testing"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/metering/migrations"
-	"github.com/dev-marker/pulse/internal/metering/pgmigrations"
-	"github.com/dev-marker/pulse/internal/platform/clickhouse/chtest"
-	"github.com/dev-marker/pulse/internal/platform/erasure/erasuretest"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/metering/migrations"
+	"github.com/amarjeet-666/pulse/internal/metering/pgmigrations"
+	"github.com/amarjeet-666/pulse/internal/platform/clickhouse/chtest"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure/erasuretest"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
 )
 
 // What an organization leaves in metering's Postgres: a period, an

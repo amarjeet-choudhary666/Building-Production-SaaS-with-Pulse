@@ -7,8 +7,8 @@ import (
 
 	"google.golang.org/protobuf/proto"
 
-	eventsv1 "github.com/dev-marker/pulse/gen/pulse/events/v1"
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
+	eventsv1 "github.com/amarjeet-666/pulse/gen/pulse/events/v1"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
 )
 
 // What goes into an envelope comes out of it.

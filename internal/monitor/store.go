@@ -10,11 +10,11 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/internal/monitor/db"
-	"github.com/dev-marker/pulse/internal/platform/audit"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/idempotency"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/monitor/db"
+	"github.com/amarjeet-666/pulse/internal/platform/audit"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/idempotency"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Store keeps monitors and their checks in monitor's own database.

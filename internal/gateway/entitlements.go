@@ -4,7 +4,7 @@ import (
 	"net/http"
 	"time"
 
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
 )
 
 // entitlements is the public JSON for what an organization may do.

@@ -3,8 +3,8 @@ package entitlements
 import (
 	"connectrpc.com/connect"
 
-	"github.com/dev-marker/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
-	"github.com/dev-marker/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
 )
 
 // Mount serves entitlements' whole contract on srv, behind opts.

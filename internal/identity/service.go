@@ -3,8 +3,8 @@ package identity
 import (
 	"connectrpc.com/connect"
 
-	"github.com/dev-marker/pulse/gen/pulse/identity/v1/identityv1connect"
-	"github.com/dev-marker/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/gen/pulse/identity/v1/identityv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
 )
 
 // Mount serves identity's whole contract on srv. Every service in it goes behind

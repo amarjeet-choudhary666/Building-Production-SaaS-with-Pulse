@@ -8,9 +8,9 @@ import (
 	"go.temporal.io/sdk/temporal"
 	"go.temporal.io/sdk/worker"
 
-	"github.com/dev-marker/pulse/internal/platform/audit"
-	"github.com/dev-marker/pulse/internal/platform/files"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/audit"
+	"github.com/amarjeet-666/pulse/internal/platform/files"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 )
 
 // Steps is identity's part of a tenant's life: where the organization is. Each

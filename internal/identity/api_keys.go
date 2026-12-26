@@ -15,9 +15,9 @@ import (
 	"connectrpc.com/connect"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/authz"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
 )
 
 // A key looks like pulse_k3j9x7m2q4ab_ZT5SSGKCLDE4T4NWOI7LUSB6XA. The start says

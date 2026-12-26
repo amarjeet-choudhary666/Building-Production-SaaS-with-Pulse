@@ -11,9 +11,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
-	"github.com/dev-marker/pulse/internal/platform/usage"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/usage"
 )
 
 const (

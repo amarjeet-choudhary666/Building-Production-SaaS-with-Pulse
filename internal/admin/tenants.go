@@ -14,11 +14,11 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	auditv1 "github.com/dev-marker/pulse/gen/pulse/audit/v1"
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
+	auditv1 "github.com/amarjeet-666/pulse/gen/pulse/audit/v1"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
 )
 
 // find looks for organizations by name, slug, ID or the owner's address.

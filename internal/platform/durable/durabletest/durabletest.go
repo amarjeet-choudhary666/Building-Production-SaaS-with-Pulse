@@ -9,8 +9,8 @@ import (
 
 	"go.temporal.io/sdk/client"
 
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/durable"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/durable"
 )
 
 // Dial returns a client for the Temporal that Compose runs. Without Temporal

@@ -9,8 +9,8 @@ import (
 	"go.opentelemetry.io/otel"
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/telemetry/telemetrytest"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry/telemetrytest"
 )
 
 var discard = slog.New(slog.DiscardHandler)

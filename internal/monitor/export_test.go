@@ -8,13 +8,13 @@ import (
 
 	"go.temporal.io/sdk/testsuite"
 
-	"github.com/dev-marker/pulse/internal/monitor/migrations"
-	"github.com/dev-marker/pulse/internal/platform/erasure/erasuretest"
-	"github.com/dev-marker/pulse/internal/platform/export"
-	"github.com/dev-marker/pulse/internal/platform/export/exporttest"
-	"github.com/dev-marker/pulse/internal/platform/files"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/monitor/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure/erasuretest"
+	"github.com/amarjeet-666/pulse/internal/platform/export"
+	"github.com/amarjeet-666/pulse/internal/platform/export/exporttest"
+	"github.com/amarjeet-666/pulse/internal/platform/files"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 	"github.com/jackc/pgx/v5/pgxpool"
 )
 

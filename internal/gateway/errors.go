@@ -7,9 +7,9 @@ import (
 
 	"connectrpc.com/connect"
 
-	"github.com/dev-marker/pulse/api"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/rpc"
+	"github.com/amarjeet-666/pulse/api"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
 )
 
 // problems is where every kind of problem is explained. A type is a promise,

@@ -11,7 +11,7 @@ import (
 	"go.opentelemetry.io/otel/trace"
 )
 
-var tracer = otel.Tracer("github.com/dev-marker/pulse/internal/platform/events")
+var tracer = otel.Tracer("github.com/amarjeet-666/pulse/internal/platform/events")
 
 // headers lets OpenTelemetry read and write a NATS message's headers, which
 // are HTTP's headers by another name.

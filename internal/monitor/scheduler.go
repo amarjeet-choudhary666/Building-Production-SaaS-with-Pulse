@@ -9,9 +9,9 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	"github.com/dev-marker/pulse/internal/monitor/db"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/internal/monitor/db"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 const (

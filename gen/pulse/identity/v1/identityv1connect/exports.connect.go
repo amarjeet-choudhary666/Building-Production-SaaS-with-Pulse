@@ -8,7 +8,7 @@ import (
 	connect "connectrpc.com/connect"
 	context "context"
 	errors "errors"
-	v1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
+	v1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
 	http "net/http"
 	strings "strings"
 )

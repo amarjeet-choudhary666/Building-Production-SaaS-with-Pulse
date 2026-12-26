@@ -9,9 +9,9 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/billing/pay"
-	"github.com/dev-marker/pulse/internal/payfake"
-	"github.com/dev-marker/pulse/internal/platform/money"
+	"github.com/amarjeet-666/pulse/internal/billing/pay"
+	"github.com/amarjeet-666/pulse/internal/payfake"
+	"github.com/amarjeet-666/pulse/internal/platform/money"
 )
 
 // contract is what billing counts on from any provider: a customer, a way to

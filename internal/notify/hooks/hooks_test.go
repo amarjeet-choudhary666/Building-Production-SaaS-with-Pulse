@@ -18,17 +18,17 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	webhooksv1 "github.com/dev-marker/pulse/gen/pulse/webhooks/v1"
-	"github.com/dev-marker/pulse/internal/notify/migrations"
-	"github.com/dev-marker/pulse/internal/platform/audit"
-	"github.com/dev-marker/pulse/internal/platform/crypt"
-	"github.com/dev-marker/pulse/internal/platform/crypt/crypttest"
-	"github.com/dev-marker/pulse/internal/platform/egress"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
-	"github.com/dev-marker/pulse/internal/platform/webhook"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	webhooksv1 "github.com/amarjeet-666/pulse/gen/pulse/webhooks/v1"
+	"github.com/amarjeet-666/pulse/internal/notify/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/audit"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt/crypttest"
+	"github.com/amarjeet-666/pulse/internal/platform/egress"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/webhook"
 )
 
 var discard = slog.New(slog.DiscardHandler)

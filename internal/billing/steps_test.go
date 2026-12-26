@@ -10,9 +10,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"go.temporal.io/sdk/temporal"
 
-	"github.com/dev-marker/pulse/internal/billing/pay"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/billing/pay"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Every billing step, twice: whatever a step did once, twice does the same.

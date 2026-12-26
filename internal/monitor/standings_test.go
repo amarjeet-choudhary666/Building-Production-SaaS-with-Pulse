@@ -6,8 +6,8 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // A suspended organization's monitors come off the schedule, and go back on

@@ -13,7 +13,7 @@ import (
 	"go.temporal.io/sdk/testsuite"
 	"go.temporal.io/sdk/workflow"
 
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 )
 
 // erasing plays every service's part of an erasure, and writes down the

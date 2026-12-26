@@ -8,7 +8,7 @@ import (
 	"go.opentelemetry.io/otel/metric"
 )
 
-var meter = otel.Meter("github.com/dev-marker/pulse/internal/platform/events")
+var meter = otel.Meter("github.com/amarjeet-666/pulse/internal/platform/events")
 
 // Two numbers only this package can know. Both are read when metrics are
 // sent, not counted as things happen, so they cost nothing in between.

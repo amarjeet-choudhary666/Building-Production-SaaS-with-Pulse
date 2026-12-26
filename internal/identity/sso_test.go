@@ -19,12 +19,12 @@ import (
 	"connectrpc.com/connect"
 	"github.com/golang-jwt/jwt/v5"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/authz"
-	"github.com/dev-marker/pulse/internal/platform/egress"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
+	"github.com/amarjeet-666/pulse/internal/platform/egress"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // idp is an identity provider that lives in the test: a discovery document, the

@@ -1,19 +1,22 @@
-# Go Microservices: Build a Real SaaS Backend
+# Pulse: Building Production SaaS with Go
 
-The code from the YouTube course **Go Microservices: Build a Real SaaS Backend**. Every line was typed on camera and every decision is explained in
-the videos.
+Pulse is a production-style SaaS backend and uptime-monitoring platform written in Go. This repository contains a complete microservices implementation built through a 34-part course:
+
+**Go Microservices: Build a Real SaaS Backend**
+
+It covers the backend systems needed to operate a real SaaS product, including identity and authorization, tenant isolation, subscriptions and billing, usage metering, scheduled monitoring, notifications, public APIs, observability, and Kubernetes deployment.
 
 - ▶ **The course on YouTube**: _link coming soon_
 - ▶ **In chapters, with your progress saved**: _link coming soon_
 
-## Follow along: one branch per episode
+## Follow Along: One Branch per Episode
 
 Each episode ends with a commit, and each episode has its own branch holding the code **as it is at the end of that
 episode**. To start an episode where the video starts, check out the previous episode's branch:
 
 ```bash
-git clone https://github.com/amarjeet-666/pulse.git
-cd pulse
+git clone https://github.com/amarjeet-choudhary666/Building-Production-SaaS-with-Pulse.git
+cd Building-Production-SaaS-with-Pulse
 git checkout ep01   # the code at the end of episode 1, where episode 2 begins
 ```
 

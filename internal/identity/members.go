@@ -13,10 +13,10 @@ import (
 	"connectrpc.com/connect"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	notifyv1 "github.com/dev-marker/pulse/gen/pulse/notify/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/authz"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	notifyv1 "github.com/amarjeet-666/pulse/gen/pulse/notify/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
 )
 
 // inviteTTL is how long the link in an invitation works.

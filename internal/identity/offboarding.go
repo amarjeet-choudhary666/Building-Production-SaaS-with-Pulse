@@ -5,7 +5,7 @@ import (
 
 	"go.temporal.io/sdk/workflow"
 
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 )
 
 // Offboarding closes an organization: a step in every service, to stop what it

@@ -7,7 +7,7 @@ import (
 
 	"connectrpc.com/connect"
 
-	"github.com/dev-marker/pulse/api"
+	"github.com/amarjeet-666/pulse/api"
 )
 
 // Every error is a problem document: the kind's type, title and status, what

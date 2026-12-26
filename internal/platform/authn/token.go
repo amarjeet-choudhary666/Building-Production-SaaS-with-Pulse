@@ -12,7 +12,7 @@ import (
 
 	"github.com/golang-jwt/jwt/v5"
 
-	"github.com/dev-marker/pulse/internal/platform/authz"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
 )
 
 // Who signs internal tokens. Each issuer has its own key, and its own JWKS.

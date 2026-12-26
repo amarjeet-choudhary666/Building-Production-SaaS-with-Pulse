@@ -8,7 +8,7 @@ import (
 	"go.temporal.io/sdk/temporal"
 	"go.temporal.io/sdk/workflow"
 
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 )
 
 // stepping is how a step runs: ten seconds a try, then tried again a second

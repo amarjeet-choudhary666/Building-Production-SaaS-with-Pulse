@@ -14,10 +14,10 @@ import (
 
 	"connectrpc.com/connect"
 
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	"github.com/dev-marker/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // The keys, as the entitlements service names them.

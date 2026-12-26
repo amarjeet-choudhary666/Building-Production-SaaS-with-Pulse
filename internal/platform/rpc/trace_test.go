@@ -10,9 +10,9 @@ import (
 	"go.opentelemetry.io/otel/sdk/trace/tracetest"
 	"go.opentelemetry.io/otel/trace"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/gen/pulse/identity/v1/identityv1connect"
-	"github.com/dev-marker/pulse/internal/platform/telemetry/telemetrytest"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/identity/v1/identityv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry/telemetrytest"
 )
 
 // call makes one call to a stub service, as part of the trace in ctx.

@@ -11,8 +11,8 @@ import (
 
 	"connectrpc.com/connect"
 
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // with returns a Set that holds these flags, as if it had loaded them.

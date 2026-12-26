@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/dev-marker/pulse/internal/platform/egress"
+	"github.com/amarjeet-666/pulse/internal/platform/egress"
 )
 
 // site starts a test server, and returns it with a Prober that may visit it.

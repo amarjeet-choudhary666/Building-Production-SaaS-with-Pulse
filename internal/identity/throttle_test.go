@@ -8,7 +8,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/redis/redistest"
+	"github.com/amarjeet-666/pulse/internal/platform/redis/redistest"
 )
 
 // The counting is done by a real Redis: its transaction, and its clock.

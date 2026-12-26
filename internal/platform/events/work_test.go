@@ -9,8 +9,8 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // connect returns a Bus on the Compose NATS, or skips the test without one.

@@ -10,8 +10,8 @@ import (
 	"time"
 	"uuid"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/link"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/link"
 )
 
 // A copy of everything Pulse holds about an organization: asked for by an

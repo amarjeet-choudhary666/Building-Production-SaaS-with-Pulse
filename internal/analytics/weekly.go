@@ -13,10 +13,10 @@ import (
 	"time"
 	"uuid"
 
-	analyticsv1 "github.com/dev-marker/pulse/gen/pulse/analytics/v1"
-	"github.com/dev-marker/pulse/internal/platform/link"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	analyticsv1 "github.com/amarjeet-666/pulse/gen/pulse/analytics/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/link"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Links is how analytics makes the link to a week's CSV: where the gateway

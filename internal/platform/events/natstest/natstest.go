@@ -7,8 +7,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // Connect returns a Bus on the NATS that Compose runs. Without NATS it skips

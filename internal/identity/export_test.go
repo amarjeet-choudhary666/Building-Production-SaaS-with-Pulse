@@ -24,14 +24,14 @@ import (
 	"go.temporal.io/sdk/testsuite"
 	"google.golang.org/protobuf/proto"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/erasure/erasuretest"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/export"
-	"github.com/dev-marker/pulse/internal/platform/export/exporttest"
-	"github.com/dev-marker/pulse/internal/platform/files"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure/erasuretest"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/export"
+	"github.com/amarjeet-666/pulse/internal/platform/export/exporttest"
+	"github.com/amarjeet-666/pulse/internal/platform/files"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 	"github.com/jackc/pgx/v5"
 )
 

@@ -6,10 +6,10 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	"github.com/dev-marker/pulse/internal/monitor/db"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	"github.com/amarjeet-666/pulse/internal/monitor/db"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // Allowance is the handler for the entitlements service's news about an

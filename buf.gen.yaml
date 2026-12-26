@@ -4,7 +4,7 @@ managed:
   enabled: true
   override:
     - file_option: go_package_prefix
-      value: github.com/dev-marker/pulse/gen
+      value: github.com/amarjeet-666/pulse/gen
 plugins:
   - local: protoc-gen-go
     out: gen

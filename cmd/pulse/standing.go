@@ -5,9 +5,9 @@ import (
 	"fmt"
 	"os"
 
-	"github.com/dev-marker/pulse/internal/billing"
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/postgres"
+	"github.com/amarjeet-666/pulse/internal/billing"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres"
 )
 
 // standing has billing announce where every subscription stands, once: the

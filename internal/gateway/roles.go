@@ -5,7 +5,7 @@ import (
 
 	"connectrpc.com/connect"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
 )
 
 // role is the public JSON for a role. A built-in role has no ID.

@@ -9,12 +9,12 @@ import (
 	"go.temporal.io/sdk/temporal"
 	"go.temporal.io/sdk/worker"
 
-	"github.com/dev-marker/pulse/internal/billing/pay"
-	"github.com/dev-marker/pulse/internal/platform/erasure"
-	"github.com/dev-marker/pulse/internal/platform/export"
-	"github.com/dev-marker/pulse/internal/platform/files"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/billing/pay"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure"
+	"github.com/amarjeet-666/pulse/internal/platform/export"
+	"github.com/amarjeet-666/pulse/internal/platform/files"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Steps is billing's part of a tenant's life: its subscription, and its

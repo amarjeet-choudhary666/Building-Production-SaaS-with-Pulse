@@ -14,13 +14,13 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	"github.com/dev-marker/pulse/internal/monitor/probe"
-	"github.com/dev-marker/pulse/internal/platform/egress"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/flags"
-	"github.com/dev-marker/pulse/internal/platform/quota"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/internal/monitor/probe"
+	"github.com/amarjeet-666/pulse/internal/platform/egress"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/flags"
+	"github.com/amarjeet-666/pulse/internal/platform/quota"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // A job that's delivered twice visits twice, at worst, and is recorded once.

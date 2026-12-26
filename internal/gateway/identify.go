@@ -9,8 +9,8 @@ import (
 
 	"connectrpc.com/connect"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
 )
 
 // anonymous is who a caller is before there's a session.

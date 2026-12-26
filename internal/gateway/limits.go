@@ -11,10 +11,10 @@ import (
 	"time"
 	"uuid"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/ratelimit"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/ratelimit"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // The buckets of callers who aren't an organization's programs. They protect

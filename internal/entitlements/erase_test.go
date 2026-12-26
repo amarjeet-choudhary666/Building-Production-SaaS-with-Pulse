@@ -4,9 +4,9 @@ import (
 	"testing"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/entitlements/migrations"
-	"github.com/dev-marker/pulse/internal/platform/erasure/erasuretest"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/entitlements/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure/erasuretest"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
 )
 
 // What an organization leaves in entitlements: its copy of the

@@ -10,7 +10,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	notifyv1 "github.com/dev-marker/pulse/gen/pulse/notify/v1"
+	notifyv1 "github.com/amarjeet-666/pulse/gen/pulse/notify/v1"
 )
 
 // SendAccountEmail queues an email with a secret link in it, for identity.

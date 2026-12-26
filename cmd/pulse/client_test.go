@@ -9,7 +9,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/dev-marker/pulse/api"
+	"github.com/amarjeet-666/pulse/api"
 )
 
 // against returns a client for a test server that answers with answer, which

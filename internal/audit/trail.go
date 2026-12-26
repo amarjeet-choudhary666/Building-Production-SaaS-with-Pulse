@@ -10,9 +10,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	auditv1 "github.com/dev-marker/pulse/gen/pulse/audit/v1"
-	"github.com/dev-marker/pulse/internal/audit/chain"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	auditv1 "github.com/amarjeet-666/pulse/gen/pulse/audit/v1"
+	"github.com/amarjeet-666/pulse/internal/audit/chain"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // Store keeps the trails in audit's own database.

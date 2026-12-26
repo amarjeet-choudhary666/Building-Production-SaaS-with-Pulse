@@ -8,8 +8,8 @@ import (
 	"os"
 	"time"
 
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // dead lists the jobs that our workers gave up on. With -replay, it sends every

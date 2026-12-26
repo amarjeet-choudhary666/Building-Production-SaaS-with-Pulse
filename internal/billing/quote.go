@@ -4,7 +4,7 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/dev-marker/pulse/internal/platform/money"
+	"github.com/amarjeet-666/pulse/internal/platform/money"
 )
 
 // A Change is what moving a subscription to another price does.

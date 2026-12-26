@@ -4,9 +4,9 @@ import (
 	"testing"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/notify/migrations"
-	"github.com/dev-marker/pulse/internal/platform/erasure/erasuretest"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/notify/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure/erasuretest"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
 )
 
 // What an organization leaves in notify: who's who, a notification with an

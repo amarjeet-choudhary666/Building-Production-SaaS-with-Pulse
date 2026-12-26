@@ -10,11 +10,11 @@ import (
 
 	"google.golang.org/protobuf/proto"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	"github.com/dev-marker/pulse/internal/platform/clickhouse"
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/clickhouse"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // century is a store for a test of Pulse's own numbers. Those cover every

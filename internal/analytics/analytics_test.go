@@ -13,13 +13,13 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	analyticsv1 "github.com/dev-marker/pulse/gen/pulse/analytics/v1"
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	"github.com/dev-marker/pulse/internal/analytics/migrations"
-	"github.com/dev-marker/pulse/internal/platform/clickhouse/chtest"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	analyticsv1 "github.com/amarjeet-666/pulse/gen/pulse/analytics/v1"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/internal/analytics/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/clickhouse/chtest"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 func newStore(t *testing.T) *Store {

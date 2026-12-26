@@ -17,7 +17,7 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/dev-marker/pulse/internal/platform/egress"
+	"github.com/amarjeet-666/pulse/internal/platform/egress"
 )
 
 // Limits of our own. They hold whatever deadline a caller brings.

@@ -9,8 +9,8 @@ import (
 
 	"connectrpc.com/connect"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
 )
 
 // errSuspended is a key whose organization is suspended, on a route it can't use now.

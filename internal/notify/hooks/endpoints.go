@@ -13,14 +13,14 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	webhooksv1 "github.com/dev-marker/pulse/gen/pulse/webhooks/v1"
-	"github.com/dev-marker/pulse/gen/pulse/webhooks/v1/webhooksv1connect"
-	"github.com/dev-marker/pulse/internal/platform/audit"
-	"github.com/dev-marker/pulse/internal/platform/crypt"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/server"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
-	"github.com/dev-marker/pulse/internal/platform/webhook"
+	webhooksv1 "github.com/amarjeet-666/pulse/gen/pulse/webhooks/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/webhooks/v1/webhooksv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/audit"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/webhook"
 )
 
 // Handler serves WebhookService, the contract in webhooks.proto.

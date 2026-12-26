@@ -4,10 +4,10 @@ import (
 	"encoding/json"
 	"testing"
 
-	"github.com/dev-marker/pulse/internal/audit/chain"
-	"github.com/dev-marker/pulse/internal/platform/export/exporttest"
-	"github.com/dev-marker/pulse/internal/platform/files"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/audit/chain"
+	"github.com/amarjeet-666/pulse/internal/platform/export/exporttest"
+	"github.com/amarjeet-666/pulse/internal/platform/files"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 )
 
 // Audit's part of a copy is the whole trail, in the export's own format: it

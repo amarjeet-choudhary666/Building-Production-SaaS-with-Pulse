@@ -13,9 +13,9 @@ import (
 
 	"connectrpc.com/connect"
 
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	"github.com/dev-marker/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // service plays the entitlements service, over real HTTP. It counts the calls,

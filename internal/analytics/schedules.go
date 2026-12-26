@@ -14,7 +14,7 @@ import (
 	"go.temporal.io/sdk/temporal"
 	"go.temporal.io/sdk/workflow"
 
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 )
 
 // Queue is where analytics' worker takes its workflows and steps.
@@ -155,7 +155,7 @@ func lastWeek(t time.Time) time.Time {
 	return day.AddDate(0, 0, -(int(day.Weekday())+6)%7-7)
 }
 
-var meter = otel.Meter("github.com/dev-marker/pulse/internal/analytics")
+var meter = otel.Meter("github.com/amarjeet-666/pulse/internal/analytics")
 
 // started is when each schedule last started its workflow. A report that
 // didn't go out on a Monday shows here as a number that stopped moving.

@@ -10,9 +10,9 @@ import (
 	"github.com/jackc/pgx/v5"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	notifyv1 "github.com/dev-marker/pulse/gen/pulse/notify/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	notifyv1 "github.com/amarjeet-666/pulse/gen/pulse/notify/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // item is one inbox row, as the contract has it.

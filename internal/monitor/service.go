@@ -3,8 +3,8 @@ package monitor
 import (
 	"connectrpc.com/connect"
 
-	"github.com/dev-marker/pulse/gen/pulse/monitor/v1/monitorv1connect"
-	"github.com/dev-marker/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/gen/pulse/monitor/v1/monitorv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
 )
 
 // Mount serves monitor's whole contract on srv, behind opts.

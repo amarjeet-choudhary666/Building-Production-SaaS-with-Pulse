@@ -15,11 +15,11 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
-	"github.com/dev-marker/pulse/internal/billing/pay"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/money"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
+	"github.com/amarjeet-666/pulse/internal/billing/pay"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/money"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Every started thousand is a whole one, at twenty cents, and the money is

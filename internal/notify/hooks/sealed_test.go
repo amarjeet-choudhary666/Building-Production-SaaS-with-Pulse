@@ -6,11 +6,11 @@ import (
 	"testing"
 	"uuid"
 
-	webhooksv1 "github.com/dev-marker/pulse/gen/pulse/webhooks/v1"
-	"github.com/dev-marker/pulse/internal/notify/migrations"
-	"github.com/dev-marker/pulse/internal/platform/crypt"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/webhook"
+	webhooksv1 "github.com/amarjeet-666/pulse/gen/pulse/webhooks/v1"
+	"github.com/amarjeet-666/pulse/internal/notify/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/webhook"
 )
 
 // The secret is sealed in its row, and comes back whole through the API.

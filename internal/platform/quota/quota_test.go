@@ -9,7 +9,7 @@ import (
 
 	"github.com/redis/go-redis/v9"
 
-	"github.com/dev-marker/pulse/internal/platform/redis/redistest"
+	"github.com/amarjeet-666/pulse/internal/platform/redis/redistest"
 )
 
 // give gives org a quota of included checks, for a period that ends in an

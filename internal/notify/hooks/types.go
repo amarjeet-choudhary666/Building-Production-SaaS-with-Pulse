@@ -3,9 +3,9 @@ package hooks
 import (
 	"time"
 
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // The event types a customer's systems can hear about. Each one is a promise:

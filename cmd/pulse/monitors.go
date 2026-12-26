@@ -9,7 +9,7 @@ import (
 	"net/http"
 	"uuid"
 
-	"github.com/dev-marker/pulse/api"
+	"github.com/amarjeet-666/pulse/api"
 )
 
 // monitors prints every monitor the key can see, and how many pages that took.

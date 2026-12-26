@@ -7,8 +7,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // The meters: everything Pulse counts.

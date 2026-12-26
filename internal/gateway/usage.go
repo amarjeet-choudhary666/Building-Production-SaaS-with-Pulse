@@ -9,7 +9,7 @@ import (
 	"connectrpc.com/connect"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
 )
 
 // meter is the public JSON for one meter's usage: the total over the range,

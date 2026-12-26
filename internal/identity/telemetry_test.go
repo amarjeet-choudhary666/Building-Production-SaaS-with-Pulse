@@ -9,9 +9,9 @@ import (
 
 	"go.opentelemetry.io/otel"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/logs"
-	"github.com/dev-marker/pulse/internal/platform/telemetry/telemetrytest"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/logs"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry/telemetrytest"
 )
 
 // A sign-up writes down the trace it happened in, next to the events it

@@ -24,7 +24,7 @@ import (
 	sdktrace "go.opentelemetry.io/otel/sdk/trace"
 	semconv "go.opentelemetry.io/otel/semconv/v1.40.0"
 
-	"github.com/dev-marker/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
 )
 
 // Every is how often a service's metrics are read and sent.

@@ -9,7 +9,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/money"
+	"github.com/amarjeet-666/pulse/internal/platform/money"
 )
 
 // Payfake is the provider we run on a laptop: cmd/payfake.

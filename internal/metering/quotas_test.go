@@ -11,17 +11,17 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
-	"github.com/dev-marker/pulse/internal/metering/db"
-	"github.com/dev-marker/pulse/internal/metering/pgmigrations"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/quota"
-	"github.com/dev-marker/pulse/internal/platform/redis/redistest"
-	"github.com/dev-marker/pulse/internal/platform/usage"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
+	"github.com/amarjeet-666/pulse/internal/metering/db"
+	"github.com/amarjeet-666/pulse/internal/metering/pgmigrations"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/quota"
+	"github.com/amarjeet-666/pulse/internal/platform/redis/redistest"
+	"github.com/amarjeet-666/pulse/internal/platform/usage"
 )
 
 // caughtUp is a meter with nothing waiting.

@@ -5,9 +5,9 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/billing/migrations"
-	"github.com/dev-marker/pulse/internal/platform/erasure/erasuretest"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/billing/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure/erasuretest"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
 )
 
 // What an organization leaves in billing: a subscription, a paid invoice with

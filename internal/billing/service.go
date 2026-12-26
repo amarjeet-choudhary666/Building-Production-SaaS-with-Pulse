@@ -3,8 +3,8 @@ package billing
 import (
 	"connectrpc.com/connect"
 
-	"github.com/dev-marker/pulse/gen/pulse/billing/v1/billingv1connect"
-	"github.com/dev-marker/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/gen/pulse/billing/v1/billingv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
 )
 
 // Mount serves billing's whole contract on srv, behind opts.

@@ -3,10 +3,10 @@ package main
 import (
 	"testing"
 
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/idempotency"
-	"github.com/dev-marker/pulse/internal/platform/retention"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/idempotency"
+	"github.com/amarjeet-666/pulse/internal/platform/retention"
 )
 
 // rule is one service's rule for one table.

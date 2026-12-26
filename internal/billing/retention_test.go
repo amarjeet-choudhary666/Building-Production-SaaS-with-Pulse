@@ -3,9 +3,9 @@ package billing
 import (
 	"testing"
 
-	"github.com/dev-marker/pulse/internal/billing/migrations"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/retention/retentiontest"
+	"github.com/amarjeet-666/pulse/internal/billing/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/retention/retentiontest"
 )
 
 // The periods the database enforces are billing's policy, and every column a

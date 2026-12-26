@@ -11,9 +11,9 @@ import (
 	"syscall"
 	"time"
 
-	"github.com/dev-marker/pulse/internal/payfake"
-	"github.com/dev-marker/pulse/internal/platform/logs"
-	"github.com/dev-marker/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/internal/payfake"
+	"github.com/amarjeet-666/pulse/internal/platform/logs"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
 )
 
 func main() {

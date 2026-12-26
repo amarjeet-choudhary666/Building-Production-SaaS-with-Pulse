@@ -8,9 +8,9 @@ import (
 	"connectrpc.com/connect"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	analyticsv1 "github.com/dev-marker/pulse/gen/pulse/analytics/v1"
-	"github.com/dev-marker/pulse/internal/platform/entitled"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	analyticsv1 "github.com/amarjeet-666/pulse/gen/pulse/analytics/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/entitled"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // A report covers the range it's asked for, in its buckets, as far back as

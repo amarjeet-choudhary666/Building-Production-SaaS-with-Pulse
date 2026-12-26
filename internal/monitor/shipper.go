@@ -15,8 +15,8 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // ErrShipping is another copy shipping the same shipment right now.
@@ -129,7 +129,7 @@ func (s *Shipper) Run(ctx context.Context) error {
 	}
 }
 
-var meter = otel.Meter("github.com/dev-marker/pulse/internal/monitor")
+var meter = otel.Meter("github.com/amarjeet-666/pulse/internal/monitor")
 
 // lag is how old the newest check we've shipped is. Checks come in all the
 // time, so while shipping keeps up it's no older than a monitor's interval.

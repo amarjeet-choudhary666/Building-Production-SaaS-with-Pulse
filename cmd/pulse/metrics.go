@@ -8,11 +8,11 @@ import (
 	"os"
 	"strings"
 
-	analyticsv1 "github.com/dev-marker/pulse/gen/pulse/analytics/v1"
-	"github.com/dev-marker/pulse/gen/pulse/analytics/v1/analyticsv1connect"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/authz"
-	"github.com/dev-marker/pulse/internal/platform/rpc"
+	analyticsv1 "github.com/amarjeet-666/pulse/gen/pulse/analytics/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/analytics/v1/analyticsv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
 )
 
 // metrics prints Pulse's own numbers: this month's bridge of recurring

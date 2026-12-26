@@ -7,14 +7,14 @@ import (
 
 	"connectrpc.com/connect"
 
-	auditv1 "github.com/dev-marker/pulse/gen/pulse/audit/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/rpc"
-	"github.com/dev-marker/pulse/internal/platform/rpc/rpctest"
-	"github.com/dev-marker/pulse/internal/platform/server"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
-	"github.com/dev-marker/pulse/internal/platform/tenant/tenanttest"
+	auditv1 "github.com/amarjeet-666/pulse/gen/pulse/audit/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc/rpctest"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant/tenanttest"
 	"github.com/jackc/pgx/v5"
 )
 

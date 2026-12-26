@@ -8,7 +8,7 @@ import (
 
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/internal/platform/retention"
+	"github.com/amarjeet-666/pulse/internal/platform/retention"
 )
 
 // Matches fails when the database's retention table says anything other than

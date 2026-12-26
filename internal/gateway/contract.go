@@ -11,7 +11,7 @@ import (
 	"github.com/getkin/kin-openapi/routers"
 	"github.com/getkin/kin-openapi/routers/legacy"
 
-	"github.com/dev-marker/pulse/api"
+	"github.com/amarjeet-666/pulse/api"
 )
 
 // contract answers with the OpenAPI document itself, so a client can read

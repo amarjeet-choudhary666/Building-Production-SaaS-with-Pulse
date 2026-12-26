@@ -10,8 +10,8 @@ import (
 	"go.opentelemetry.io/otel/attribute"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/dev-marker/pulse/internal/platform/telemetry"
-	"github.com/dev-marker/pulse/internal/platform/telemetry/telemetrytest"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry/telemetrytest"
 )
 
 // An event takes its trace across the bus: it's published as the request's

@@ -7,7 +7,7 @@ import (
 
 	"connectrpc.com/connect"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
 )
 
 type line struct {

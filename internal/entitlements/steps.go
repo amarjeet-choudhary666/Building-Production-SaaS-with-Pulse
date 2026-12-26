@@ -8,12 +8,12 @@ import (
 	"github.com/jackc/pgx/v5"
 	"go.temporal.io/sdk/worker"
 
-	"github.com/dev-marker/pulse/internal/entitlements/db"
-	"github.com/dev-marker/pulse/internal/platform/erasure"
-	"github.com/dev-marker/pulse/internal/platform/export"
-	"github.com/dev-marker/pulse/internal/platform/files"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/entitlements/db"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure"
+	"github.com/amarjeet-666/pulse/internal/platform/export"
+	"github.com/amarjeet-666/pulse/internal/platform/files"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Steps is entitlements' part of a tenant's life: what its plan allows, from

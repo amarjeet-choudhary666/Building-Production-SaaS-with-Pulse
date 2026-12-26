@@ -18,8 +18,8 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	eventsv1 "github.com/dev-marker/pulse/gen/pulse/events/v1"
-	"github.com/dev-marker/pulse/internal/platform/telemetry"
+	eventsv1 "github.com/amarjeet-666/pulse/gen/pulse/events/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry"
 )
 
 // Every subject in Pulse, in one place: pulse.<service>.<entity>.<event>.

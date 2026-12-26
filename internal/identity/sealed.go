@@ -3,7 +3,7 @@ package identity
 import (
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/crypt"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt"
 )
 
 // clientSecretOf is where an organization's single sign-on client secret is

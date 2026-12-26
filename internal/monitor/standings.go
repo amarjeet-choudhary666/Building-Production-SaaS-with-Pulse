@@ -5,8 +5,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/dev-marker/pulse/internal/monitor/db"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/monitor/db"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // Standing is the handler for billing's word on an organization. A suspended

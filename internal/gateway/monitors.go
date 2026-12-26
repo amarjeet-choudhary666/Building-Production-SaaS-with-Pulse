@@ -4,8 +4,8 @@ import (
 	"context"
 	"uuid"
 
-	"github.com/dev-marker/pulse/api"
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/api"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
 )
 
 // The public API's monitors: the contract's operations, on the monitor service.

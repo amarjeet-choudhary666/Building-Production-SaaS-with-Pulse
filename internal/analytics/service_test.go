@@ -4,10 +4,10 @@ import (
 	"log/slog"
 	"testing"
 
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/rpc"
-	"github.com/dev-marker/pulse/internal/platform/rpc/rpctest"
-	"github.com/dev-marker/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc/rpctest"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
 )
 
 // Every call refuses a caller with no token.

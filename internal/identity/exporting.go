@@ -18,10 +18,10 @@ import (
 	"go.temporal.io/sdk/temporal"
 	"go.temporal.io/sdk/workflow"
 
-	"github.com/dev-marker/pulse/internal/platform/export"
-	"github.com/dev-marker/pulse/internal/platform/link"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/export"
+	"github.com/amarjeet-666/pulse/internal/platform/link"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // copying is how the steps of a copy run: tried again ten times, ten

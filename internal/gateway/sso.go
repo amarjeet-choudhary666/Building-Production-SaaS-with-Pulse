@@ -8,7 +8,7 @@ import (
 
 	"connectrpc.com/connect"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
 )
 
 // connection is the public JSON for an organization's single sign-on. There's

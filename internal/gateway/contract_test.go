@@ -6,7 +6,7 @@ import (
 	"testing"
 	"uuid"
 
-	"github.com/dev-marker/pulse/api"
+	"github.com/amarjeet-666/pulse/api"
 )
 
 // Every operation in the contract is served, at its path and with its method,

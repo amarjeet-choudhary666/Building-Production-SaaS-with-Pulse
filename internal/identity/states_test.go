@@ -6,8 +6,8 @@ import (
 	"time"
 	"uuid"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // Billing's word on an organization is a move in the table: suspended, and

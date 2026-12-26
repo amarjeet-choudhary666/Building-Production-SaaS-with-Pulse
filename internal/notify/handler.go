@@ -9,10 +9,10 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/gen/pulse/notify/v1/notifyv1connect"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/server"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/gen/pulse/notify/v1/notifyv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Handler serves NotificationService, the contract in notify.proto.

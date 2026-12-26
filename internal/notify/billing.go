@@ -5,9 +5,9 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // Money is the handler for billing's dunning and account events, and for

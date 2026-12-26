@@ -5,8 +5,8 @@ import (
 	"testing"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/crypt"
-	"github.com/dev-marker/pulse/internal/platform/crypt/crypttest"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt/crypttest"
 )
 
 func secretOf(org uuid.UUID) crypt.Field {

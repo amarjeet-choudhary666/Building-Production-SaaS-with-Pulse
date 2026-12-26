@@ -14,11 +14,11 @@ import (
 	"google.golang.org/protobuf/encoding/protojson"
 	"google.golang.org/protobuf/proto"
 
-	"github.com/dev-marker/pulse/gen/pulse/audit/v1/auditv1connect"
-	"github.com/dev-marker/pulse/gen/pulse/billing/v1/billingv1connect"
-	"github.com/dev-marker/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
-	"github.com/dev-marker/pulse/gen/pulse/identity/v1/identityv1connect"
-	"github.com/dev-marker/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/gen/pulse/audit/v1/auditv1connect"
+	"github.com/amarjeet-666/pulse/gen/pulse/billing/v1/billingv1connect"
+	"github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1/entitlementsv1connect"
+	"github.com/amarjeet-666/pulse/gen/pulse/identity/v1/identityv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
 )
 
 // Clients are the services admin asks, each through its staff calls.

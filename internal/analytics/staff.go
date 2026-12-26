@@ -9,9 +9,9 @@ import (
 	"connectrpc.com/connect"
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	analyticsv1 "github.com/dev-marker/pulse/gen/pulse/analytics/v1"
-	"github.com/dev-marker/pulse/gen/pulse/analytics/v1/analyticsv1connect"
-	"github.com/dev-marker/pulse/internal/platform/server"
+	analyticsv1 "github.com/amarjeet-666/pulse/gen/pulse/analytics/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/analytics/v1/analyticsv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
 )
 
 // Staff answers MetricsService: Pulse's own numbers, for the people who run

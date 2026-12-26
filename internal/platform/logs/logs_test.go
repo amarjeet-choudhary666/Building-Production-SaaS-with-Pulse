@@ -9,7 +9,7 @@ import (
 
 	"go.opentelemetry.io/otel"
 
-	"github.com/dev-marker/pulse/internal/platform/telemetry/telemetrytest"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry/telemetrytest"
 )
 
 // A line written inside a span names its trace and its span. A line written

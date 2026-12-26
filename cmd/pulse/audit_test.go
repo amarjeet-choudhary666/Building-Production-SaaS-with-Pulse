@@ -15,13 +15,13 @@ import (
 	"github.com/jackc/pgx/v5"
 	"google.golang.org/protobuf/proto"
 
-	auditv1 "github.com/dev-marker/pulse/gen/pulse/audit/v1"
-	"github.com/dev-marker/pulse/internal/audit"
-	"github.com/dev-marker/pulse/internal/audit/migrations"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	auditv1 "github.com/amarjeet-666/pulse/gen/pulse/audit/v1"
+	"github.com/amarjeet-666/pulse/internal/audit"
+	"github.com/amarjeet-666/pulse/internal/audit/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // An export checks out with the customer's own copy of the tool, offline,

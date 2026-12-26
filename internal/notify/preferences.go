@@ -9,7 +9,7 @@ import (
 	"connectrpc.com/connect"
 	"github.com/jackc/pgx/v5"
 
-	notifyv1 "github.com/dev-marker/pulse/gen/pulse/notify/v1"
+	notifyv1 "github.com/amarjeet-666/pulse/gen/pulse/notify/v1"
 )
 
 // GetPreferences returns what the caller hears about, on every channel: what

@@ -6,8 +6,8 @@ import (
 	"strings"
 	"uuid"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // Changes keeps every subscription change billing announces, each one once,

@@ -3,9 +3,9 @@ package entitlements
 import (
 	"testing"
 
-	"github.com/dev-marker/pulse/internal/entitlements/migrations"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/retention/retentiontest"
+	"github.com/amarjeet-666/pulse/internal/entitlements/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/retention/retentiontest"
 )
 
 // The periods the database enforces are entitlements's policy, and every column a

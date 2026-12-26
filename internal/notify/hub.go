@@ -5,8 +5,8 @@ import (
 	"sync"
 	"uuid"
 
-	notifyv1 "github.com/dev-marker/pulse/gen/pulse/notify/v1"
-	"github.com/dev-marker/pulse/internal/platform/events"
+	notifyv1 "github.com/amarjeet-666/pulse/gen/pulse/notify/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
 )
 
 // A Hub hands new inbox items to the streams this copy of notify holds. A

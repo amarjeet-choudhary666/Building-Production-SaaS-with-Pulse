@@ -3,8 +3,8 @@ package notify
 import (
 	"time"
 
-	"github.com/dev-marker/pulse/internal/platform/authz"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 )
 
 // A Topic is what a person can turn off, one channel at a time. To is who

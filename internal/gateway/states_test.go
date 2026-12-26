@@ -6,10 +6,10 @@ import (
 	"testing"
 	"uuid"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	"github.com/dev-marker/pulse/gen/pulse/billing/v1/billingv1connect"
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/gen/pulse/identity/v1/identityv1connect"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/billing/v1/billingv1connect"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/identity/v1/identityv1connect"
 )
 
 // owing is billing for an organization that owes us. It answers the calls that

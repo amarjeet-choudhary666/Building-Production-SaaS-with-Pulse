@@ -10,8 +10,8 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/dev-marker/pulse/internal/audit/chain"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/audit/chain"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // A Verdict is what walking a trail found.

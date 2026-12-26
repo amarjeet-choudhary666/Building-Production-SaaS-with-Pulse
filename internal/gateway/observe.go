@@ -13,7 +13,7 @@ import (
 	semconv "go.opentelemetry.io/otel/semconv/v1.40.0"
 	"go.opentelemetry.io/otel/trace"
 
-	"github.com/dev-marker/pulse/internal/platform/rpc"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
 )
 
 // observe gives every request an ID of our own, a span, and one log line when
@@ -52,10 +52,10 @@ func (a *API) observe(next http.Handler) http.Handler {
 }
 
 var (
-	tracer = otel.Tracer("github.com/dev-marker/pulse/internal/gateway")
+	tracer = otel.Tracer("github.com/amarjeet-666/pulse/internal/gateway")
 	// requests is how long each request took, by route and status. Its edges
 	// are the answers we care about: 300 ms is our objective's line.
-	requests, _ = otel.Meter("github.com/dev-marker/pulse/internal/gateway").Float64Histogram(
+	requests, _ = otel.Meter("github.com/amarjeet-666/pulse/internal/gateway").Float64Histogram(
 		"http.server.request.duration", metric.WithUnit("s"),
 		metric.WithExplicitBucketBoundaries(0.05, 0.1, 0.3, 1, 3))
 )

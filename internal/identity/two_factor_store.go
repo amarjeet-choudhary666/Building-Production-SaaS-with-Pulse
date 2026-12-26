@@ -7,7 +7,7 @@ import (
 
 	"github.com/jackc/pgx/v5"
 
-	"github.com/dev-marker/pulse/internal/identity/db"
+	"github.com/amarjeet-666/pulse/internal/identity/db"
 )
 
 // What the two-factor calls can say went wrong.

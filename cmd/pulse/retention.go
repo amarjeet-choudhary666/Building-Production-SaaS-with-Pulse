@@ -9,16 +9,16 @@ import (
 	"slices"
 	"time"
 
-	"github.com/dev-marker/pulse/internal/audit"
-	"github.com/dev-marker/pulse/internal/billing"
-	"github.com/dev-marker/pulse/internal/entitlements"
-	"github.com/dev-marker/pulse/internal/identity"
-	"github.com/dev-marker/pulse/internal/metering"
-	"github.com/dev-marker/pulse/internal/monitor"
-	"github.com/dev-marker/pulse/internal/notify"
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/postgres"
-	"github.com/dev-marker/pulse/internal/platform/retention"
+	"github.com/amarjeet-666/pulse/internal/audit"
+	"github.com/amarjeet-666/pulse/internal/billing"
+	"github.com/amarjeet-666/pulse/internal/entitlements"
+	"github.com/amarjeet-666/pulse/internal/identity"
+	"github.com/amarjeet-666/pulse/internal/metering"
+	"github.com/amarjeet-666/pulse/internal/monitor"
+	"github.com/amarjeet-666/pulse/internal/notify"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres"
+	"github.com/amarjeet-666/pulse/internal/platform/retention"
 )
 
 // policies is every service's retention policy: what we tell a customer is

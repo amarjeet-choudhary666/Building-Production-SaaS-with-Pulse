@@ -7,7 +7,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/redis/redistest"
+	"github.com/amarjeet-666/pulse/internal/platform/redis/redistest"
 )
 
 // a key of its own for each test, so runs never share a bucket.

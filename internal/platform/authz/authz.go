@@ -8,7 +8,7 @@ import (
 	"google.golang.org/protobuf/proto"
 	"google.golang.org/protobuf/reflect/protoreflect"
 
-	authzv1 "github.com/dev-marker/pulse/gen/pulse/authz/v1"
+	authzv1 "github.com/amarjeet-666/pulse/gen/pulse/authz/v1"
 )
 
 // A permission is a verb on a thing. This is every one Pulse has, and the

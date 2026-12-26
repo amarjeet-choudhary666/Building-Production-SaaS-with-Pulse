@@ -3,7 +3,7 @@ package gateway
 import (
 	"net/http"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
 )
 
 // The routes where people manage keys. They take a session and never a key,

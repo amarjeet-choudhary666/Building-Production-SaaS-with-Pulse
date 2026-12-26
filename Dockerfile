@@ -7,7 +7,7 @@ COPY . .
 ARG VERSION=dev
 RUN --mount=type=cache,target=/go/pkg/mod --mount=type=cache,target=/root/.cache/go-build \
     CGO_ENABLED=0 go build -trimpath -o /out/ \
-    -ldflags "-s -w -X github.com/dev-marker/pulse/internal/platform/telemetry.Version=${VERSION}" \
+    -ldflags "-s -w -X github.com/amarjeet-666/pulse/internal/platform/telemetry.Version=${VERSION}" \
     ./cmd/...
 
 FROM gcr.io/distroless/static-debian12:nonroot

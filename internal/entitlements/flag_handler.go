@@ -5,8 +5,8 @@ import (
 	"strings"
 	"uuid"
 
-	entitlementsv1 "github.com/dev-marker/pulse/gen/pulse/entitlements/v1"
-	"github.com/dev-marker/pulse/internal/platform/authn"
+	entitlementsv1 "github.com/amarjeet-666/pulse/gen/pulse/entitlements/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
 )
 
 // FlagHandler serves FlagService, the contract in flags.proto.

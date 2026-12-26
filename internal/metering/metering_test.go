@@ -10,12 +10,12 @@ import (
 	ch "github.com/ClickHouse/clickhouse-go/v2"
 	"google.golang.org/protobuf/proto"
 
-	meteringv1 "github.com/dev-marker/pulse/gen/pulse/metering/v1"
-	"github.com/dev-marker/pulse/internal/metering/migrations"
-	"github.com/dev-marker/pulse/internal/platform/clickhouse/chtest"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
-	"github.com/dev-marker/pulse/internal/platform/usage"
+	meteringv1 "github.com/amarjeet-666/pulse/gen/pulse/metering/v1"
+	"github.com/amarjeet-666/pulse/internal/metering/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/clickhouse/chtest"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/platform/usage"
 )
 
 // unknownSetting is ClickHouse's code for a setting the query never sent.

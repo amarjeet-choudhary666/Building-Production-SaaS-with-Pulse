@@ -8,7 +8,7 @@ import (
 
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	analyticsv1 "github.com/dev-marker/pulse/gen/pulse/analytics/v1"
+	analyticsv1 "github.com/amarjeet-666/pulse/gen/pulse/analytics/v1"
 )
 
 // A Range is what a report covers: from and to, cut into buckets, and for

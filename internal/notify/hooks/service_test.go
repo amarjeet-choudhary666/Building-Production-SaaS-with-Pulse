@@ -7,14 +7,14 @@ import (
 
 	"connectrpc.com/connect"
 
-	webhooksv1 "github.com/dev-marker/pulse/gen/pulse/webhooks/v1"
-	"github.com/dev-marker/pulse/internal/notify/migrations"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/rpc"
-	"github.com/dev-marker/pulse/internal/platform/rpc/rpctest"
-	"github.com/dev-marker/pulse/internal/platform/server"
-	"github.com/dev-marker/pulse/internal/platform/tenant/tenanttest"
+	webhooksv1 "github.com/amarjeet-666/pulse/gen/pulse/webhooks/v1"
+	"github.com/amarjeet-666/pulse/internal/notify/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc"
+	"github.com/amarjeet-666/pulse/internal/platform/rpc/rpctest"
+	"github.com/amarjeet-666/pulse/internal/platform/server"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant/tenanttest"
 )
 
 // Every call refuses a caller with no token.

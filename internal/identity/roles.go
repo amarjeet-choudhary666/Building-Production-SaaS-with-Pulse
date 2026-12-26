@@ -6,8 +6,8 @@ import (
 	"slices"
 	"uuid"
 
-	identityv1 "github.com/dev-marker/pulse/gen/pulse/identity/v1"
-	"github.com/dev-marker/pulse/internal/platform/authz"
+	identityv1 "github.com/amarjeet-666/pulse/gen/pulse/identity/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
 )
 
 // A Role is a named set of permissions. A built-in role has no ID, because it

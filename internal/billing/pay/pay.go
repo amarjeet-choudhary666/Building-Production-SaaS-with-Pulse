@@ -7,7 +7,7 @@ import (
 	"errors"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/platform/money"
+	"github.com/amarjeet-666/pulse/internal/platform/money"
 )
 
 // A Provider holds the money. Billing needs three things from it, and nothing else.

@@ -11,10 +11,10 @@ import (
 
 	"connectrpc.com/connect"
 
-	notifyv1 "github.com/dev-marker/pulse/gen/pulse/notify/v1"
-	"github.com/dev-marker/pulse/gen/pulse/notify/v1/notifyv1connect"
-	"github.com/dev-marker/pulse/internal/platform/authn"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	notifyv1 "github.com/amarjeet-666/pulse/gen/pulse/notify/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/notify/v1/notifyv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // inbox is a NotificationService whose WatchInbox does whatever the test says.

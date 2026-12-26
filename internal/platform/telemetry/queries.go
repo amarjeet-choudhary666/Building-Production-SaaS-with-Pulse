@@ -10,7 +10,7 @@ import (
 	"go.opentelemetry.io/otel/trace"
 )
 
-var tracer = otel.Tracer("github.com/dev-marker/pulse/internal/platform/telemetry")
+var tracer = otel.Tracer("github.com/amarjeet-666/pulse/internal/platform/telemetry")
 
 // Queries is a pgx tracer: one span for each query a request makes.
 func Queries() pgx.QueryTracer {

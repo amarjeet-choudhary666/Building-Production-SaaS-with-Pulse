@@ -12,16 +12,16 @@ import (
 	"github.com/jackc/pgx/v5/pgxpool"
 	"google.golang.org/protobuf/proto"
 
-	monitorv1 "github.com/dev-marker/pulse/gen/pulse/monitor/v1"
-	"github.com/dev-marker/pulse/internal/monitor/migrations"
-	"github.com/dev-marker/pulse/internal/platform/config"
-	"github.com/dev-marker/pulse/internal/platform/events"
-	"github.com/dev-marker/pulse/internal/platform/events/natstest"
-	"github.com/dev-marker/pulse/internal/platform/postgres"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/retention"
-	"github.com/dev-marker/pulse/internal/platform/telemetry/telemetrytest"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	monitorv1 "github.com/amarjeet-666/pulse/gen/pulse/monitor/v1"
+	"github.com/amarjeet-666/pulse/internal/monitor/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/config"
+	"github.com/amarjeet-666/pulse/internal/platform/events"
+	"github.com/amarjeet-666/pulse/internal/platform/events/natstest"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/retention"
+	"github.com/amarjeet-666/pulse/internal/platform/telemetry/telemetrytest"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // owner is monitor's database as the role that owns its tables.

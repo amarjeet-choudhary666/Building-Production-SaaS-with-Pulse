@@ -6,12 +6,12 @@ import (
 	"testing"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/identity/migrations"
-	"github.com/dev-marker/pulse/internal/platform/crypt/crypttest"
-	"github.com/dev-marker/pulse/internal/platform/erasure/erasuretest"
-	"github.com/dev-marker/pulse/internal/platform/files"
-	"github.com/dev-marker/pulse/internal/platform/postgres/pgtest"
-	"github.com/dev-marker/pulse/internal/platform/tenancy"
+	"github.com/amarjeet-666/pulse/internal/identity/migrations"
+	"github.com/amarjeet-666/pulse/internal/platform/crypt/crypttest"
+	"github.com/amarjeet-666/pulse/internal/platform/erasure/erasuretest"
+	"github.com/amarjeet-666/pulse/internal/platform/files"
+	"github.com/amarjeet-666/pulse/internal/platform/postgres/pgtest"
+	"github.com/amarjeet-666/pulse/internal/platform/tenancy"
 )
 
 // What an organization leaves in identity: an owner who's only here, a

@@ -12,7 +12,7 @@ import (
 	"strconv"
 	"time"
 
-	"github.com/dev-marker/pulse/api"
+	"github.com/amarjeet-666/pulse/api"
 )
 
 // newClient returns a client for Pulse's public API, generated from the

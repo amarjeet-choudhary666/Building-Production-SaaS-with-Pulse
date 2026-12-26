@@ -6,8 +6,8 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/billing/pay"
-	"github.com/dev-marker/pulse/internal/platform/tenant"
+	"github.com/amarjeet-666/pulse/internal/billing/pay"
+	"github.com/amarjeet-666/pulse/internal/platform/tenant"
 )
 
 // Activities are everything the subscription workflow does to the world. Each

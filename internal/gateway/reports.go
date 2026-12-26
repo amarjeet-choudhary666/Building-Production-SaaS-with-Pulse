@@ -14,9 +14,9 @@ import (
 
 	"google.golang.org/protobuf/types/known/timestamppb"
 
-	"github.com/dev-marker/pulse/api"
-	analyticsv1 "github.com/dev-marker/pulse/gen/pulse/analytics/v1"
-	"github.com/dev-marker/pulse/internal/platform/authz"
+	"github.com/amarjeet-666/pulse/api"
+	analyticsv1 "github.com/amarjeet-666/pulse/gen/pulse/analytics/v1"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
 )
 
 // Reports: two operations in the contract, for people and for keys with

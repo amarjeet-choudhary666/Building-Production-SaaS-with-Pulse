@@ -11,7 +11,7 @@ import (
 	"time"
 	"uuid"
 
-	"github.com/dev-marker/pulse/internal/billing/pay"
+	"github.com/amarjeet-666/pulse/internal/billing/pay"
 )
 
 // sign is what payfake does to every delivery.

@@ -7,9 +7,9 @@ import (
 
 	"connectrpc.com/connect"
 
-	billingv1 "github.com/dev-marker/pulse/gen/pulse/billing/v1"
-	"github.com/dev-marker/pulse/gen/pulse/billing/v1/billingv1connect"
-	"github.com/dev-marker/pulse/internal/platform/authn"
+	billingv1 "github.com/amarjeet-666/pulse/gen/pulse/billing/v1"
+	"github.com/amarjeet-666/pulse/gen/pulse/billing/v1/billingv1connect"
+	"github.com/amarjeet-666/pulse/internal/platform/authn"
 )
 
 // fakeBilling stands in for the billing service. It answers every call with

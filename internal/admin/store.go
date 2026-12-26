@@ -14,7 +14,7 @@ import (
 	"github.com/jackc/pgx/v5"
 	"github.com/jackc/pgx/v5/pgxpool"
 
-	"github.com/dev-marker/pulse/internal/platform/authz"
+	"github.com/amarjeet-666/pulse/internal/platform/authz"
 )
 
 // Staff is a member of Pulse's staff, and what their role lets them do.
