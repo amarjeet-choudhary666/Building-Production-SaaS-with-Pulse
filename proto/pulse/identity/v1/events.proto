@@ -1,0 +1,51 @@
+syntax = "proto3";
+
+package pulse.identity.v1;
+
+import "google/protobuf/timestamp.proto";
+
+// The facts identity publishes. An event is something other services may keep
+// forever: no tokens, no links and no passwords ever go into one.
+
+// OrganizationCreated is published on pulse.identity.organization.created when
+// somebody signs up, and a new tenant exists.
+message OrganizationCreated {
+  string organization_id = 1;
+  string name = 2;
+  string slug = 3;
+  string owner_user_id = 4;
+  string owner_email = 5;
+}
+
+// OrganizationChanged is published on pulse.identity.organization.changed
+// when an organization moves from one state to another: set up, suspended,
+// closed, brought back. The tenant in the envelope is the organization.
+message OrganizationChanged {
+  string state = 1;
+  string previous = 2;
+  string reason = 3;
+}
+
+// Membership is published when somebody joins an organization, on
+// pulse.identity.member.joined, when their role changes, on
+// pulse.identity.member.changed, and when they leave, on
+// pulse.identity.member.left. It says who, at which address, and in which
+// role: what a service needs to know who to tell.
+message Membership {
+  string member_id = 1;
+  string user_id = 2;
+  string email = 3;
+  string role = 4;
+}
+
+// Access is published on pulse.identity.access.started when a member of
+// Pulse's staff starts working inside an organization, and on
+// pulse.identity.access.ended when they stop or their time runs out. The
+// tenant in the envelope is the organization: its owners hear about it.
+message Access {
+  string access_id = 1;
+  string staff = 2; // their name
+  string reason = 3;
+  google.protobuf.Timestamp until = 4;
+  repeated string permissions = 5;
+}

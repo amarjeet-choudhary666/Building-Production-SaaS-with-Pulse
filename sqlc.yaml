@@ -1,0 +1,103 @@
+version: "2"
+sql:
+  - engine: postgresql
+    schema: internal/identity/migrations
+    queries: internal/identity/queries
+    gen:
+      go:
+        package: db
+        out: internal/identity/db
+        sql_package: pgx/v5
+        overrides:
+          - db_type: uuid
+            go_type: { import: uuid, type: UUID }
+          - db_type: timestamptz
+            go_type: { import: time, type: Time }
+          - db_type: uuid
+            nullable: true
+            go_type: { import: uuid, type: UUID, pointer: true }
+          - db_type: timestamptz
+            nullable: true
+            go_type: { import: time, type: Time, pointer: true }
+          - db_type: text
+            nullable: true
+            go_type: { type: string, pointer: true }
+  - engine: postgresql
+    schema: internal/monitor/migrations
+    queries: internal/monitor/queries
+    gen:
+      go:
+        package: db
+        out: internal/monitor/db
+        sql_package: pgx/v5
+        overrides:
+          - db_type: uuid
+            go_type: { import: uuid, type: UUID }
+          - db_type: timestamptz
+            go_type: { import: time, type: Time }
+          - db_type: timestamptz
+            nullable: true
+            go_type: { import: time, type: Time, pointer: true }
+  - engine: postgresql
+    schema: internal/billing/migrations
+    queries: internal/billing/queries
+    gen:
+      go:
+        package: db
+        out: internal/billing/db
+        sql_package: pgx/v5
+        overrides:
+          - db_type: uuid
+            go_type: { import: uuid, type: UUID }
+          - db_type: timestamptz
+            go_type: { import: time, type: Time }
+          - db_type: timestamptz
+            nullable: true
+            go_type: { import: time, type: Time, pointer: true }
+          - db_type: pg_catalog.int8
+            nullable: true
+            go_type: { type: int64, pointer: true }
+          - db_type: text
+            nullable: true
+            go_type: { type: string, pointer: true }
+  - engine: postgresql
+    schema: internal/entitlements/migrations
+    queries: internal/entitlements/queries
+    gen:
+      go:
+        package: db
+        out: internal/entitlements/db
+        sql_package: pgx/v5
+        overrides:
+          - db_type: uuid
+            go_type: { import: uuid, type: UUID }
+          - db_type: timestamptz
+            go_type: { import: time, type: Time }
+          - db_type: timestamptz
+            nullable: true
+            go_type: { import: time, type: Time, pointer: true }
+  - engine: postgresql
+    schema: internal/metering/pgmigrations
+    queries: internal/metering/queries
+    gen:
+      go:
+        package: db
+        out: internal/metering/db
+        sql_package: pgx/v5
+        overrides:
+          - db_type: uuid
+            go_type: { import: uuid, type: UUID }
+          - db_type: timestamptz
+            go_type: { import: time, type: Time }
+          - db_type: timestamptz
+            nullable: true
+            go_type: { import: time, type: Time, pointer: true }
+          - db_type: text
+            nullable: true
+            go_type: { type: string, pointer: true }
+          - db_type: pg_catalog.int8
+            nullable: true
+            go_type: { type: int64, pointer: true }
+          - db_type: pg_catalog.bool
+            nullable: true
+            go_type: { type: bool, pointer: true }
